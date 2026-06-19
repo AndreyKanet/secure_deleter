@@ -1,0 +1,42 @@
+\doxysection{Batch\+Processor.\+h}
+\hypertarget{_batch_processor_8h_source}{}\label{_batch_processor_8h_source}\index{include/utils/BatchProcessor.h@{include/utils/BatchProcessor.h}}
+\doxymbox{\hyperlink{_batch_processor_8h}{См. документацию.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#ifndef\ BATCHPROCESSOR\_H}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#define\ BATCHPROCESSOR\_H}}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <filesystem>}}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_secure_deleter_8h}{core/SecureDeleter.h}}"{}}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_audit_logger_8h}{utils/AuditLogger.h}}"{}}}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00022\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_batch_processor_a903f9ce92e4c240628273d3372b6aea8}{BatchProcessor}}\ \{}
+\DoxyCodeLine{00023\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00029\ \ \ \ \ \doxymbox{\hyperlink{class_batch_processor_a903f9ce92e4c240628273d3372b6aea8}{BatchProcessor}}(\doxymbox{\hyperlink{class_secure_deleter}{SecureDeleter}}\&\ deleter,\ \doxymbox{\hyperlink{class_audit_logger}{AuditLogger}}\&\ logger);}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00041\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_batch_processor_a5cfb4428ece490014b02c856a76441f1}{processDirectory}}(\textcolor{keyword}{const}\ std::string\&\ dir,}
+\DoxyCodeLine{00042\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{OverwritePattern}}\ pattern,\ \textcolor{keywordtype}{int}\ passes,}
+\DoxyCodeLine{00043\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ extensionFilter\ =\ \textcolor{stringliteral}{"{}"{}},}
+\DoxyCodeLine{00044\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ sizeFilterMin\ =\ -\/1,\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ sizeFilterMax\ =\ -\/1);}
+\DoxyCodeLine{00045\ }
+\DoxyCodeLine{00055\ \ \ \ \ std::vector<std::filesystem::path>\ \doxymbox{\hyperlink{class_batch_processor_aa3cc5ea967dc492e88d5f3f62732ef4b}{collectFiles}}(\textcolor{keyword}{const}\ std::string\&\ dir,}
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ extensionFilter,}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ sizeFilterMin,}
+\DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ sizeFilterMax,}
+\DoxyCodeLine{00059\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\&\ totalSize)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00061\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00062\ \ \ \ \ \doxymbox{\hyperlink{class_secure_deleter}{SecureDeleter}}\&\ deleter;\ }
+\DoxyCodeLine{00063\ \ \ \ \ \doxymbox{\hyperlink{class_audit_logger}{AuditLogger}}\&\ logger;\ \ \ \ }
+\DoxyCodeLine{00064\ }
+\DoxyCodeLine{00072\ \ \ \ \ \textcolor{keywordtype}{void}\ printProgressBar(\textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ processedSize,\ \textcolor{keywordtype}{long}\ \textcolor{keywordtype}{long}\ totalSize,}
+\DoxyCodeLine{00073\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::filesystem::path\&\ currentFile,}
+\DoxyCodeLine{00074\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ elapsedSec)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00075\ \};}
+\DoxyCodeLine{00076\ }
+\DoxyCodeLine{00077\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

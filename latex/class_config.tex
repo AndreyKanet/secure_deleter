@@ -1,0 +1,131 @@
+\doxysection{Класс Config}
+\hypertarget{class_config}{}\label{class_config}\index{Config@{Config}}
+
+
+Класс-\/синглтон для управления настройками.  
+
+
+
+
+{\ttfamily \+\#include $<$Config.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{class_config_ab65fdcc61adefb4abf04dadc23232d0f}{parse\+Command\+Line}} (int argc, char \texorpdfstring{$\ast$}{*}argv\+[$\,$]\+)
+\begin{DoxyCompactList}\small\item\em Разобрать аргументы командной строки и применить настройки. \end{DoxyCompactList}\item 
+std::\+filesystem::\+path \doxymbox{\hyperlink{class_config_ab9c97553be2c2f0bc697a9eb53f2f04f}{get\+Log\+Dir}} () const
+\begin{DoxyCompactList}\small\item\em Получить путь к директории логов. \end{DoxyCompactList}\item 
+std::\+filesystem::\+path \doxymbox{\hyperlink{class_config_a288b7f26fbfc21a4ab1a1e4a45972b37}{get\+Log\+File}} () const
+\begin{DoxyCompactList}\small\item\em Получить путь к файлу лога. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_config_a0909db27b99d41f72d43c8f10feba707}{set\+Log\+Dir}} (const std::\+string \&dir)
+\begin{DoxyCompactList}\small\item\em Установить директорию логов. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_config_ae93b45bfd480d77493cf5161275ce624}{set\+Log\+File}} (const std::\+string \&file)
+\begin{DoxyCompactList}\small\item\em Установить полный путь к файлу лога. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Открытые статические члены}
+\begin{DoxyCompactItemize}
+\item 
+static \doxymbox{\hyperlink{class_config}{Config}} \& \doxymbox{\hyperlink{class_config_a52ae1e3685e26ba3689691b627d33647}{get\+Instance}} ()
+\begin{DoxyCompactList}\small\item\em Получить единственный экземпляр конфигурации. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс-\/синглтон для управления настройками. 
+
+Хранит пути к директории и файлу логов. Поддерживает парсинг аргументов командной строки. 
+
+\label{class_config_doc-func-members}
+\Hypertarget{class_config_doc-func-members}
+\doxysubsection{Методы}
+\Hypertarget{class_config_a52ae1e3685e26ba3689691b627d33647}\index{Config@{Config}!getInstance@{getInstance}}
+\index{getInstance@{getInstance}!Config@{Config}}
+\doxysubsubsection{\texorpdfstring{getInstance()}{getInstance()}}
+{\footnotesize\ttfamily \label{class_config_a52ae1e3685e26ba3689691b627d33647} 
+\doxymbox{\hyperlink{class_config}{Config}} \& Config::\+get\+Instance (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Получить единственный экземпляр конфигурации. 
+
+\begin{DoxyReturn}{Возвращает}
+Ссылка на объект \doxylink{class_config}{Config}. 
+\end{DoxyReturn}
+\Hypertarget{class_config_ab9c97553be2c2f0bc697a9eb53f2f04f}\index{Config@{Config}!getLogDir@{getLogDir}}
+\index{getLogDir@{getLogDir}!Config@{Config}}
+\doxysubsubsection{\texorpdfstring{getLogDir()}{getLogDir()}}
+{\footnotesize\ttfamily \label{class_config_ab9c97553be2c2f0bc697a9eb53f2f04f} 
+std::\+filesystem::\+path Config::\+get\+Log\+Dir (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Получить путь к директории логов. 
+
+\begin{DoxyReturn}{Возвращает}
+Объект std::\+filesystem::\+path. 
+\end{DoxyReturn}
+\Hypertarget{class_config_a288b7f26fbfc21a4ab1a1e4a45972b37}\index{Config@{Config}!getLogFile@{getLogFile}}
+\index{getLogFile@{getLogFile}!Config@{Config}}
+\doxysubsubsection{\texorpdfstring{getLogFile()}{getLogFile()}}
+{\footnotesize\ttfamily \label{class_config_a288b7f26fbfc21a4ab1a1e4a45972b37} 
+std::\+filesystem::\+path Config::\+get\+Log\+File (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Получить путь к файлу лога. 
+
+\begin{DoxyReturn}{Возвращает}
+Объект std::\+filesystem::\+path. 
+\end{DoxyReturn}
+\Hypertarget{class_config_ab65fdcc61adefb4abf04dadc23232d0f}\index{Config@{Config}!parseCommandLine@{parseCommandLine}}
+\index{parseCommandLine@{parseCommandLine}!Config@{Config}}
+\doxysubsubsection{\texorpdfstring{parseCommandLine()}{parseCommandLine()}}
+{\footnotesize\ttfamily \label{class_config_ab65fdcc61adefb4abf04dadc23232d0f} 
+void Config::\+parse\+Command\+Line (\begin{DoxyParamCaption}\item[{int}]{argc}{, }\item[{char \texorpdfstring{$\ast$}{*}}]{argv}{\+[$\,$]\+}\end{DoxyParamCaption})}
+
+
+
+Разобрать аргументы командной строки и применить настройки. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em argc} & Количество аргументов. \\
+\hline
+{\em argv} & Массив аргументов.\\
+\hline
+\end{DoxyParams}
+Поддерживаются ключи:\+ --log-\/dir $<$путь$>$ — задаёт директорию для логов (файл audit.\+csv внутри неё). --log-\/file $<$путь$>$ — задаёт полный путь к файлу лога. \Hypertarget{class_config_a0909db27b99d41f72d43c8f10feba707}\index{Config@{Config}!setLogDir@{setLogDir}}
+\index{setLogDir@{setLogDir}!Config@{Config}}
+\doxysubsubsection{\texorpdfstring{setLogDir()}{setLogDir()}}
+{\footnotesize\ttfamily \label{class_config_a0909db27b99d41f72d43c8f10feba707} 
+void Config::\+set\+Log\+Dir (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{dir}{}\end{DoxyParamCaption})}
+
+
+
+Установить директорию логов. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em dir} & Путь к директории. Файл лога будет называться audit.\+csv внутри неё. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_config_ae93b45bfd480d77493cf5161275ce624}\index{Config@{Config}!setLogFile@{setLogFile}}
+\index{setLogFile@{setLogFile}!Config@{Config}}
+\doxysubsubsection{\texorpdfstring{setLogFile()}{setLogFile()}}
+{\footnotesize\ttfamily \label{class_config_ae93b45bfd480d77493cf5161275ce624} 
+void Config::\+set\+Log\+File (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{file}{}\end{DoxyParamCaption})}
+
+
+
+Установить полный путь к файлу лога. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em file} & Путь к файлу. Директория будет извлечена из пути. \\
+\hline
+\end{DoxyParams}
+
+
+Объявления и описания членов классов находятся в файлах:\+\begin{DoxyCompactItemize}
+\item 
+include/\+utils/\+\doxymbox{\hyperlink{_config_8h}{Config.\+h}}\item 
+src/\+\doxymbox{\hyperlink{_config_8cpp}{Config.\+cpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,36 @@
+\doxysection{Config.\+h}
+\hypertarget{_config_8h_source}{}\label{_config_8h_source}\index{include/utils/Config.h@{include/utils/Config.h}}
+\doxymbox{\hyperlink{_config_8h}{См. документацию.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#ifndef\ CONFIG\_H}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#define\ CONFIG\_H}}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <filesystem>}}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00018\ \textcolor{keyword}{class\ }Config\ \{}
+\DoxyCodeLine{00019\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keyword}{static}\ Config\&\ \doxymbox{\hyperlink{class_config_a52ae1e3685e26ba3689691b627d33647}{getInstance}}();}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00035\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_config_ab65fdcc61adefb4abf04dadc23232d0f}{parseCommandLine}}(\textcolor{keywordtype}{int}\ argc,\ \textcolor{keywordtype}{char}*\ argv[]);}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00041\ \ \ \ \ std::filesystem::path\ \doxymbox{\hyperlink{class_config_ab9c97553be2c2f0bc697a9eb53f2f04f}{getLogDir}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ log\_dir\_;\ \}}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00047\ \ \ \ \ std::filesystem::path\ \doxymbox{\hyperlink{class_config_a288b7f26fbfc21a4ab1a1e4a45972b37}{getLogFile}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ log\_file\_;\ \}}
+\DoxyCodeLine{00048\ }
+\DoxyCodeLine{00053\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_config_a0909db27b99d41f72d43c8f10feba707}{setLogDir}}(\textcolor{keyword}{const}\ std::string\&\ dir);}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00059\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_config_ae93b45bfd480d77493cf5161275ce624}{setLogFile}}(\textcolor{keyword}{const}\ std::string\&\ file);}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00061\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00062\ \ \ \ \ \doxymbox{\hyperlink{class_config}{Config}}()\ =\ \textcolor{keywordflow}{default};\ }
+\DoxyCodeLine{00063\ }
+\DoxyCodeLine{00064\ \ \ \ \ std::filesystem::path\ log\_dir\_\ =\ \textcolor{stringliteral}{"{}logs"{}};\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00065\ \ \ \ \ std::filesystem::path\ log\_file\_\ =\ \textcolor{stringliteral}{"{}logs/audit.csv"{}};\ }
+\DoxyCodeLine{00066\ \};}
+\DoxyCodeLine{00067\ }
+\DoxyCodeLine{00068\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

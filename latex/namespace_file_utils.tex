@@ -1,0 +1,58 @@
+\doxysection{Пространство имен File\+Utils}
+\hypertarget{namespace_file_utils}{}\label{namespace_file_utils}\index{FileUtils@{FileUtils}}
+
+
+Пространство имён для вспомогательных файловых операций.  
+
+
+\doxysubsubsection*{Функции}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{namespace_file_utils_aacc8228ba72a69de85887af7b8dec77d}{flush\+To\+Disk}} (std::\+fstream \&file)
+\begin{DoxyCompactList}\small\item\em Сбросить буфер потока на диск и выполнить синхронизацию (fsync на Linux). \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{namespace_file_utils_af76e5b4afead3537156cdb80c13cc9a4}{fill\+Buffer}} (char \texorpdfstring{$\ast$}{*}buffer, size\+\_\+t size, \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{Overwrite\+Pattern}} pattern, std::\+mt19937 \&rng)
+\begin{DoxyCompactList}\small\item\em Заполнить буфер данными в соответствии с заданным паттерном. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Пространство имён для вспомогательных файловых операций. 
+
+\label{namespace_file_utils_doc-func-members}
+\Hypertarget{namespace_file_utils_doc-func-members}
+\doxysubsection{Функции}
+\Hypertarget{namespace_file_utils_af76e5b4afead3537156cdb80c13cc9a4}\index{FileUtils@{FileUtils}!fillBuffer@{fillBuffer}}
+\index{fillBuffer@{fillBuffer}!FileUtils@{FileUtils}}
+\doxysubsubsection{\texorpdfstring{fillBuffer()}{fillBuffer()}}
+{\footnotesize\ttfamily \label{namespace_file_utils_af76e5b4afead3537156cdb80c13cc9a4} 
+void File\+Utils::\+fill\+Buffer (\begin{DoxyParamCaption}\item[{char \texorpdfstring{$\ast$}{*}}]{buffer}{, }\item[{size\+\_\+t}]{size}{, }\item[{\doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{Overwrite\+Pattern}}}]{pattern}{, }\item[{std::\+mt19937 \&}]{rng}{}\end{DoxyParamCaption})}
+
+
+
+Заполнить буфер данными в соответствии с заданным паттерном. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em buffer} & Указатель на буфер. \\
+\hline
+{\em size} & Размер буфера в байтах. \\
+\hline
+{\em pattern} & Паттерн заполнения (ZERO, ONE, RANDOM). \\
+\hline
+{\em rng} & Генератор случайных чисел (используется только для RANDOM). \\
+\hline
+\end{DoxyParams}
+\Hypertarget{namespace_file_utils_aacc8228ba72a69de85887af7b8dec77d}\index{FileUtils@{FileUtils}!flushToDisk@{flushToDisk}}
+\index{flushToDisk@{flushToDisk}!FileUtils@{FileUtils}}
+\doxysubsubsection{\texorpdfstring{flushToDisk()}{flushToDisk()}}
+{\footnotesize\ttfamily \label{namespace_file_utils_aacc8228ba72a69de85887af7b8dec77d} 
+void File\+Utils::\+flush\+To\+Disk (\begin{DoxyParamCaption}\item[{std::\+fstream \&}]{file}{}\end{DoxyParamCaption})}
+
+
+
+Сбросить буфер потока на диск и выполнить синхронизацию (fsync на Linux). 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em file} & Ссылка на объект std::\+fstream. \\
+\hline
+\end{DoxyParams}

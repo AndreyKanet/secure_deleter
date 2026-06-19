@@ -1,0 +1,170 @@
+\doxysection{Файл include/\+utils/\+common.h}
+\hypertarget{common_8h}{}\label{common_8h}\index{include/utils/common.h@{include/utils/common.h}}
+
+
+Общие константы, перечисления и структуры, используемые во всём проекте.  
+
+
+{\ttfamily \+\#include $<$cstddef$>$}\newline
+{\ttfamily \+\#include $<$cstdint$>$}\newline
+{\ttfamily \+\#include $<$string$>$}\newline
+{\ttfamily \+\#include $<$string\+\_\+view$>$}\newline
+\doxysubsubsection*{Классы}
+\begin{DoxyCompactItemize}
+\item 
+struct \doxymbox{\hyperlink{struct_deletion_result}{Deletion\+Result}}
+\begin{DoxyCompactList}\small\item\em Структура, хранящая результат операции безопасного удаления. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Перечисления}
+\begin{DoxyCompactItemize}
+\item 
+enum class \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{Overwrite\+Pattern}} :\+ uint8\+\_\+t \{ \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993a529e9e0beb5f85d1f132917c1a09860c}{ZERO}}
+, \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993abc21e6484530fc9d0313cb816b733396}{ONE}}
+, \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993a170e02e86972c2be8559884cc3c12254}{RANDOM}}
+ \}
+\begin{DoxyCompactList}\small\item\em Тип паттерна (шаблона) для перезаписи данных. \end{DoxyCompactList}\item 
+enum class \doxymbox{\hyperlink{common_8h_a4355f70984470f39484c1400e561998c}{File\+Validation\+Result}} \{ \doxymbox{\hyperlink{common_8h_a4355f70984470f39484c1400e561998cae0aa021e21dddbd6d8cecec71e9cf564}{OK}}
+, \doxymbox{\hyperlink{common_8h_a4355f70984470f39484c1400e561998cab85df04e922fe1dd3c1f0692faeaacef}{SKIP}}
+, \doxymbox{\hyperlink{common_8h_a4355f70984470f39484c1400e561998cacd22bad976363fdd1bfbf6759fede482}{ERR}}
+ \}
+\begin{DoxyCompactList}\small\item\em Результат проверки файла на возможность безопасного удаления. \end{DoxyCompactList}\item 
+enum class \doxymbox{\hyperlink{common_8h_ac94ff0554eb8ee494d4431cdb2e6f3af}{Operation\+Status}} \{ \doxymbox{\hyperlink{common_8h_ac94ff0554eb8ee494d4431cdb2e6f3afad0749aaba8b833466dfcbb0428e4f89c}{SUCCESS}}
+, \doxymbox{\hyperlink{common_8h_ac94ff0554eb8ee494d4431cdb2e6f3afacd22bad976363fdd1bfbf6759fede482}{ERR}}
+ \}
+\begin{DoxyCompactList}\small\item\em Статус выполнения операции удаления. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Функции}
+\begin{DoxyCompactItemize}
+\item 
+constexpr std::\+string\+\_\+view \doxymbox{\hyperlink{common_8h_a9c61fb044c40e50a650e068d826bb00b}{pattern\+To\+String}} (\doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{Overwrite\+Pattern}} p) noexcept
+\begin{DoxyCompactList}\small\item\em Преобразует значение перечисления \doxylink{common_8h_afad19d26e145c796be7843f1d7cbe993}{Overwrite\+Pattern} в строковое представление. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Переменные}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{common_8h_a82d229dc043ea915d840a06390c86e1e}\label{common_8h_a82d229dc043ea915d840a06390c86e1e} 
+constexpr size\+\_\+t {\bfseries DEFAULT\+\_\+\+BUFFER\+\_\+\+SIZE} = 64 \texorpdfstring{$\ast$}{*} 1024
+\begin{DoxyCompactList}\small\item\em Размер буфера для операций чтения/\+записи (64 КБ). \end{DoxyCompactList}\item 
+\Hypertarget{common_8h_a74ece8f72ec545bab3024382df4e402f}\label{common_8h_a74ece8f72ec545bab3024382df4e402f} 
+constexpr int {\bfseries DEFAULT\+\_\+\+PASSES} = 1
+\begin{DoxyCompactList}\small\item\em Количество проходов перезаписи по умолчанию. \end{DoxyCompactList}\item 
+\Hypertarget{common_8h_a1770bf6fb0e02dfde3b38d07ab4ed460}\label{common_8h_a1770bf6fb0e02dfde3b38d07ab4ed460} 
+constexpr int {\bfseries MAX\+\_\+\+PASSES} = 10
+\begin{DoxyCompactList}\small\item\em Максимально допустимое количество проходов перезаписи. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Общие константы, перечисления и структуры, используемые во всём проекте. 
+
+\begin{DoxyDate}{Дата}
+2026 
+\end{DoxyDate}
+
+
+\label{common_8h_doc-enum-members}
+\Hypertarget{common_8h_doc-enum-members}
+\doxysubsection{Перечисления}
+\Hypertarget{common_8h_a4355f70984470f39484c1400e561998c}\index{common.h@{common.h}!FileValidationResult@{FileValidationResult}}
+\index{FileValidationResult@{FileValidationResult}!common.h@{common.h}}
+\doxysubsubsection{\texorpdfstring{FileValidationResult}{FileValidationResult}}
+{\footnotesize\ttfamily \label{common_8h_a4355f70984470f39484c1400e561998c} 
+enum class \doxymbox{\hyperlink{common_8h_a4355f70984470f39484c1400e561998c}{File\+Validation\+Result}}\hspace{0.3cm}{\ttfamily [strong]}}
+
+
+
+Результат проверки файла на возможность безопасного удаления. 
+
+\begin{DoxyEnumFields}[2]{Элементы перечислений}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{OK@{OK}!common.h@{common.h}}
+\index{common.h@{common.h}!OK@{OK}}
+}\Hypertarget{common_8h_a4355f70984470f39484c1400e561998cae0aa021e21dddbd6d8cecec71e9cf564}\label{common_8h_a4355f70984470f39484c1400e561998cae0aa021e21dddbd6d8cecec71e9cf564} 
+OK&Файл пригоден для удаления. \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SKIP@{SKIP}!common.h@{common.h}}
+\index{common.h@{common.h}!SKIP@{SKIP}}
+}\Hypertarget{common_8h_a4355f70984470f39484c1400e561998cab85df04e922fe1dd3c1f0692faeaacef}\label{common_8h_a4355f70984470f39484c1400e561998cab85df04e922fe1dd3c1f0692faeaacef} 
+SKIP&Файл не подходит (пропускается). \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ERR@{ERR}!common.h@{common.h}}
+\index{common.h@{common.h}!ERR@{ERR}}
+}\Hypertarget{common_8h_a4355f70984470f39484c1400e561998cacd22bad976363fdd1bfbf6759fede482}\label{common_8h_a4355f70984470f39484c1400e561998cacd22bad976363fdd1bfbf6759fede482} 
+ERR&Произошла ошибка при проверке. \\
+\hline
+
+\end{DoxyEnumFields}
+\Hypertarget{common_8h_ac94ff0554eb8ee494d4431cdb2e6f3af}\index{common.h@{common.h}!OperationStatus@{OperationStatus}}
+\index{OperationStatus@{OperationStatus}!common.h@{common.h}}
+\doxysubsubsection{\texorpdfstring{OperationStatus}{OperationStatus}}
+{\footnotesize\ttfamily \label{common_8h_ac94ff0554eb8ee494d4431cdb2e6f3af} 
+enum class \doxymbox{\hyperlink{common_8h_ac94ff0554eb8ee494d4431cdb2e6f3af}{Operation\+Status}}\hspace{0.3cm}{\ttfamily [strong]}}
+
+
+
+Статус выполнения операции удаления. 
+
+\begin{DoxyEnumFields}[2]{Элементы перечислений}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SUCCESS@{SUCCESS}!common.h@{common.h}}
+\index{common.h@{common.h}!SUCCESS@{SUCCESS}}
+}\Hypertarget{common_8h_ac94ff0554eb8ee494d4431cdb2e6f3afad0749aaba8b833466dfcbb0428e4f89c}\label{common_8h_ac94ff0554eb8ee494d4431cdb2e6f3afad0749aaba8b833466dfcbb0428e4f89c} 
+SUCCESS&Операция выполнена успешно. \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ERR@{ERR}!common.h@{common.h}}
+\index{common.h@{common.h}!ERR@{ERR}}
+}\Hypertarget{common_8h_ac94ff0554eb8ee494d4431cdb2e6f3afacd22bad976363fdd1bfbf6759fede482}\label{common_8h_ac94ff0554eb8ee494d4431cdb2e6f3afacd22bad976363fdd1bfbf6759fede482} 
+ERR&Произошла ошибка. \\
+\hline
+
+\end{DoxyEnumFields}
+\Hypertarget{common_8h_afad19d26e145c796be7843f1d7cbe993}\index{common.h@{common.h}!OverwritePattern@{OverwritePattern}}
+\index{OverwritePattern@{OverwritePattern}!common.h@{common.h}}
+\doxysubsubsection{\texorpdfstring{OverwritePattern}{OverwritePattern}}
+{\footnotesize\ttfamily \label{common_8h_afad19d26e145c796be7843f1d7cbe993} 
+enum class \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{Overwrite\+Pattern}} :\+ uint8\+\_\+t\hspace{0.3cm}{\ttfamily [strong]}}
+
+
+
+Тип паттерна (шаблона) для перезаписи данных. 
+
+\begin{DoxyEnumFields}[2]{Элементы перечислений}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ZERO@{ZERO}!common.h@{common.h}}
+\index{common.h@{common.h}!ZERO@{ZERO}}
+}\Hypertarget{common_8h_afad19d26e145c796be7843f1d7cbe993a529e9e0beb5f85d1f132917c1a09860c}\label{common_8h_afad19d26e145c796be7843f1d7cbe993a529e9e0beb5f85d1f132917c1a09860c} 
+ZERO&Заполнение нулевыми байтами (0x00). \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ONE@{ONE}!common.h@{common.h}}
+\index{common.h@{common.h}!ONE@{ONE}}
+}\Hypertarget{common_8h_afad19d26e145c796be7843f1d7cbe993abc21e6484530fc9d0313cb816b733396}\label{common_8h_afad19d26e145c796be7843f1d7cbe993abc21e6484530fc9d0313cb816b733396} 
+ONE&Заполнение единичными байтами (0x\+FF). \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{RANDOM@{RANDOM}!common.h@{common.h}}
+\index{common.h@{common.h}!RANDOM@{RANDOM}}
+}\Hypertarget{common_8h_afad19d26e145c796be7843f1d7cbe993a170e02e86972c2be8559884cc3c12254}\label{common_8h_afad19d26e145c796be7843f1d7cbe993a170e02e86972c2be8559884cc3c12254} 
+RANDOM&Заполнение случайными байтами. \\
+\hline
+
+\end{DoxyEnumFields}
+
+
+\label{common_8h_doc-func-members}
+\Hypertarget{common_8h_doc-func-members}
+\doxysubsection{Функции}
+\Hypertarget{common_8h_a9c61fb044c40e50a650e068d826bb00b}\index{common.h@{common.h}!patternToString@{patternToString}}
+\index{patternToString@{patternToString}!common.h@{common.h}}
+\doxysubsubsection{\texorpdfstring{patternToString()}{patternToString()}}
+{\footnotesize\ttfamily \label{common_8h_a9c61fb044c40e50a650e068d826bb00b} 
+std::\+string\+\_\+view pattern\+To\+String (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{Overwrite\+Pattern}}}]{p}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+Преобразует значение перечисления \doxylink{common_8h_afad19d26e145c796be7843f1d7cbe993}{Overwrite\+Pattern} в строковое представление. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em p} & Паттерн перезаписи. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Строковое представление (ZERO, ONE, RANDOM или UNKNOWN). 
+\end{DoxyReturn}

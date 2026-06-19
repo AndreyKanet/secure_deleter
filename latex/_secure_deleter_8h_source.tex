@@ -1,0 +1,31 @@
+\doxysection{Secure\+Deleter.\+h}
+\hypertarget{_secure_deleter_8h_source}{}\label{_secure_deleter_8h_source}\index{include/core/SecureDeleter.h@{include/core/SecureDeleter.h}}
+\doxymbox{\hyperlink{_secure_deleter_8h}{См. документацию.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#ifndef\ SECUREDELETER\_H}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#define\ SECUREDELETER\_H}}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{common_8h}{utils/common.h}}"{}}}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00019\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_secure_deleter}{SecureDeleter}}\ \{}
+\DoxyCodeLine{00020\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00028\ \ \ \ \ [[nodiscard]]\ \doxymbox{\hyperlink{struct_deletion_result}{DeletionResult}}\ \doxymbox{\hyperlink{class_secure_deleter_a0598f6eb806dfeb15631bd7a957fe8c2}{deleteSecurely}}(\textcolor{keyword}{const}\ std::string\&\ path,}
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{OverwritePattern}}\ pattern,}
+\DoxyCodeLine{00030\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ passes);}
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_secure_deleter_afa7ecad6a52a3d7fd4c4fce14a0d39f4}{overwrite}}(\textcolor{keyword}{const}\ std::string\&\ path,\ \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{OverwritePattern}}\ pattern,\ \textcolor{keywordtype}{int}\ passes);}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00049\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_secure_deleter_a4a22388178e5a3a53b25dafe746abf72}{verify}}(\textcolor{keyword}{const}\ std::string\&\ path,\ \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{OverwritePattern}}\ pattern)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00051\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00061\ \ \ \ \ \textcolor{keywordtype}{void}\ writeSinglePass(std::fstream\&\ file,\ std::streamsize\ fileSize,}
+\DoxyCodeLine{00062\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{OverwritePattern}}\ pattern,\ \textcolor{keywordtype}{int}\ passNumber,}
+\DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ path);}
+\DoxyCodeLine{00064\ \};}
+\DoxyCodeLine{00065\ }
+\DoxyCodeLine{00066\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

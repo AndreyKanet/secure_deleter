@@ -1,0 +1,114 @@
+\doxysection{Класс Batch\+Processor}
+\hypertarget{class_batch_processor}{}\label{class_batch_processor}\index{BatchProcessor@{BatchProcessor}}
+
+
+Обработчик пакетного удаления файлов.  
+
+
+
+
+{\ttfamily \+\#include $<$Batch\+Processor.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_batch_processor_a903f9ce92e4c240628273d3372b6aea8}{Batch\+Processor}} (\doxymbox{\hyperlink{class_secure_deleter}{Secure\+Deleter}} \&deleter, \doxymbox{\hyperlink{class_audit_logger}{Audit\+Logger}} \&logger)
+\begin{DoxyCompactList}\small\item\em Конструктор. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_batch_processor_a5cfb4428ece490014b02c856a76441f1}{process\+Directory}} (const std::\+string \&dir, \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{Overwrite\+Pattern}} pattern, int passes, const std::\+string \&extension\+Filter="{}"{}, long long size\+Filter\+Min=-\/1, long long size\+Filter\+Max=-\/1)
+\begin{DoxyCompactList}\small\item\em Обработать все файлы в директории, соответствующие фильтрам. \end{DoxyCompactList}\item 
+std::\+vector$<$ std::\+filesystem::\+path $>$ \doxymbox{\hyperlink{class_batch_processor_aa3cc5ea967dc492e88d5f3f62732ef4b}{collect\+Files}} (const std::\+string \&dir, const std::\+string \&extension\+Filter, long long size\+Filter\+Min, long long size\+Filter\+Max, long long \&total\+Size) const
+\begin{DoxyCompactList}\small\item\em Собрать список файлов в директории с учётом фильтров. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Обработчик пакетного удаления файлов. 
+
+Собирает файлы из директории по фильтрам, запускает безопасное удаление для каждого, отображает прогресс-\/бар и логирует результаты. 
+
+\label{class_batch_processor_doc-constructors}
+\Hypertarget{class_batch_processor_doc-constructors}
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{class_batch_processor_a903f9ce92e4c240628273d3372b6aea8}\index{BatchProcessor@{BatchProcessor}!BatchProcessor@{BatchProcessor}}
+\index{BatchProcessor@{BatchProcessor}!BatchProcessor@{BatchProcessor}}
+\doxysubsubsection{\texorpdfstring{BatchProcessor()}{BatchProcessor()}}
+{\footnotesize\ttfamily \label{class_batch_processor_a903f9ce92e4c240628273d3372b6aea8} 
+Batch\+Processor::\+\+Batch\+Processor (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{class_secure_deleter}{Secure\+Deleter}} \&}]{deleter}{, }\item[{\doxymbox{\hyperlink{class_audit_logger}{Audit\+Logger}} \&}]{logger}{}\end{DoxyParamCaption})}
+
+
+
+Конструктор. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em deleter} & Ссылка на объект \doxylink{class_secure_deleter}{Secure\+Deleter}. \\
+\hline
+{\em logger} & Ссылка на объект \doxylink{class_audit_logger}{Audit\+Logger}. \\
+\hline
+\end{DoxyParams}
+
+
+\label{class_batch_processor_doc-func-members}
+\Hypertarget{class_batch_processor_doc-func-members}
+\doxysubsection{Методы}
+\Hypertarget{class_batch_processor_aa3cc5ea967dc492e88d5f3f62732ef4b}\index{BatchProcessor@{BatchProcessor}!collectFiles@{collectFiles}}
+\index{collectFiles@{collectFiles}!BatchProcessor@{BatchProcessor}}
+\doxysubsubsection{\texorpdfstring{collectFiles()}{collectFiles()}}
+{\footnotesize\ttfamily \label{class_batch_processor_aa3cc5ea967dc492e88d5f3f62732ef4b} 
+std::\+vector$<$ fs::\+path $>$ Batch\+Processor::\+collect\+Files (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{dir}{, }\item[{const std::\+string \&}]{extension\+Filter}{, }\item[{long long}]{size\+Filter\+Min}{, }\item[{long long}]{size\+Filter\+Max}{, }\item[{long long \&}]{total\+Size}{}\end{DoxyParamCaption}) const}
+
+
+
+Собрать список файлов в директории с учётом фильтров. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em dir} & Путь к директории. \\
+\hline
+{\em extension\+Filter} & Фильтр по расширению. \\
+\hline
+{\em size\+Filter\+Min} & Минимальный размер. \\
+\hline
+{\em size\+Filter\+Max} & Максимальный размер. \\
+\hline
+{\em total\+Size} & \+[out]\+ Суммарный размер всех собранных файлов. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Вектор путей к файлам. 
+\end{DoxyReturn}
+\Hypertarget{class_batch_processor_a5cfb4428ece490014b02c856a76441f1}\index{BatchProcessor@{BatchProcessor}!processDirectory@{processDirectory}}
+\index{processDirectory@{processDirectory}!BatchProcessor@{BatchProcessor}}
+\doxysubsubsection{\texorpdfstring{processDirectory()}{processDirectory()}}
+{\footnotesize\ttfamily \label{class_batch_processor_a5cfb4428ece490014b02c856a76441f1} 
+void Batch\+Processor::\+process\+Directory (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{dir}{, }\item[{\doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{Overwrite\+Pattern}}}]{pattern}{, }\item[{int}]{passes}{, }\item[{const std::\+string \&}]{extension\+Filter}{ = {\ttfamily "{}"{}}, }\item[{long long}]{size\+Filter\+Min}{ = {\ttfamily -\/1}, }\item[{long long}]{size\+Filter\+Max}{ = {\ttfamily -\/1}}\end{DoxyParamCaption})}
+
+
+
+Обработать все файлы в директории, соответствующие фильтрам. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em dir} & Путь к директории. \\
+\hline
+{\em pattern} & Паттерн перезаписи. \\
+\hline
+{\em passes} & Количество проходов. \\
+\hline
+{\em extension\+Filter} & Фильтр по расширению (например "{}.\+txt"{}). Пустая строка — все файлы. \\
+\hline
+{\em size\+Filter\+Min} & Минимальный размер в байтах (-\/1 — без ограничений). \\
+\hline
+{\em size\+Filter\+Max} & Максимальный размер в байтах (-\/1 — без ограничений). \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em std::\+runtime\+\_\+error} & Если директория не существует или не является директорией. \\
+\hline
+\end{DoxyExceptions}
+
+
+Объявления и описания членов классов находятся в файлах:\+\begin{DoxyCompactItemize}
+\item 
+include/\+utils/\+\doxymbox{\hyperlink{_batch_processor_8h}{Batch\+Processor.\+h}}\item 
+src/\+\doxymbox{\hyperlink{_batch_processor_8cpp}{Batch\+Processor.\+cpp}}\end{DoxyCompactItemize}

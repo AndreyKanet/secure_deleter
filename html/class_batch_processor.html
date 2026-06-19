@@ -1,0 +1,302 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>My Project: Класс BatchProcessor</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">My Project
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',true);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_batch_processor.html','','class_batch_processor-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Класс BatchProcessor</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Обработчик пакетного удаления файлов.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_batch_processor_8h_source.html">BatchProcessor.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a903f9ce92e4c240628273d3372b6aea8" id="r_a903f9ce92e4c240628273d3372b6aea8"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a903f9ce92e4c240628273d3372b6aea8">BatchProcessor</a> (<a class="el" href="class_secure_deleter.html">SecureDeleter</a> &amp;deleter, <a class="el" href="class_audit_logger.html">AuditLogger</a> &amp;logger)</td></tr>
+<tr class="memdesc:a903f9ce92e4c240628273d3372b6aea8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор.  <br /></td></tr>
+<tr class="memitem:a5cfb4428ece490014b02c856a76441f1" id="r_a5cfb4428ece490014b02c856a76441f1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5cfb4428ece490014b02c856a76441f1">processDirectory</a> (const std::string &amp;dir, <a class="el" href="common_8h.html#afad19d26e145c796be7843f1d7cbe993">OverwritePattern</a> pattern, int passes, const std::string &amp;extensionFilter=&quot;&quot;, long long sizeFilterMin=-1, long long sizeFilterMax=-1)</td></tr>
+<tr class="memdesc:a5cfb4428ece490014b02c856a76441f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Обработать все файлы в директории, соответствующие фильтрам.  <br /></td></tr>
+<tr class="memitem:aa3cc5ea967dc492e88d5f3f62732ef4b" id="r_aa3cc5ea967dc492e88d5f3f62732ef4b"><td class="memItemLeft">std::vector&lt; std::filesystem::path &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aa3cc5ea967dc492e88d5f3f62732ef4b">collectFiles</a> (const std::string &amp;dir, const std::string &amp;extensionFilter, long long sizeFilterMin, long long sizeFilterMax, long long &amp;totalSize) const</td></tr>
+<tr class="memdesc:aa3cc5ea967dc492e88d5f3f62732ef4b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Собрать список файлов в директории с учётом фильтров.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Обработчик пакетного удаления файлов. </p>
+<p>Собирает файлы из директории по фильтрам, запускает безопасное удаление для каждого, отображает прогресс-бар и логирует результаты. </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="a903f9ce92e4c240628273d3372b6aea8" name="a903f9ce92e4c240628273d3372b6aea8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a903f9ce92e4c240628273d3372b6aea8">&#9670;&#160;</a></span>BatchProcessor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">BatchProcessor::BatchProcessor </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_secure_deleter.html">SecureDeleter</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>deleter</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_audit_logger.html">AuditLogger</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>logger</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Конструктор. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">deleter</td><td>Ссылка на объект <a class="el" href="class_secure_deleter.html" title="Безопасный удалитель файлов.">SecureDeleter</a>. </td></tr>
+    <tr><td class="paramname">logger</td><td>Ссылка на объект <a class="el" href="class_audit_logger.html" title="Аудиторский логгер.">AuditLogger</a>. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="aa3cc5ea967dc492e88d5f3f62732ef4b" name="aa3cc5ea967dc492e88d5f3f62732ef4b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa3cc5ea967dc492e88d5f3f62732ef4b">&#9670;&#160;</a></span>collectFiles()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; fs::path &gt; BatchProcessor::collectFiles </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>dir</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>extensionFilter</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long long</td>          <td class="paramname"><span class="paramname"><em>sizeFilterMin</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long long</td>          <td class="paramname"><span class="paramname"><em>sizeFilterMax</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long long &amp;</td>          <td class="paramname"><span class="paramname"><em>totalSize</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Собрать список файлов в директории с учётом фильтров. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">dir</td><td>Путь к директории. </td></tr>
+    <tr><td class="paramname">extensionFilter</td><td>Фильтр по расширению. </td></tr>
+    <tr><td class="paramname">sizeFilterMin</td><td>Минимальный размер. </td></tr>
+    <tr><td class="paramname">sizeFilterMax</td><td>Максимальный размер. </td></tr>
+    <tr><td class="paramname">totalSize</td><td>[out] Суммарный размер всех собранных файлов. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Вектор путей к файлам. </dd></dl>
+
+</div>
+</div>
+<a id="a5cfb4428ece490014b02c856a76441f1" name="a5cfb4428ece490014b02c856a76441f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5cfb4428ece490014b02c856a76441f1">&#9670;&#160;</a></span>processDirectory()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void BatchProcessor::processDirectory </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>dir</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="common_8h.html#afad19d26e145c796be7843f1d7cbe993">OverwritePattern</a></td>          <td class="paramname"><span class="paramname"><em>pattern</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>passes</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>extensionFilter</em></span><span class="paramdefsep"> = </span><span class="paramdefval">&quot;&quot;</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long long</td>          <td class="paramname"><span class="paramname"><em>sizeFilterMin</em></span><span class="paramdefsep"> = </span><span class="paramdefval">-1</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long long</td>          <td class="paramname"><span class="paramname"><em>sizeFilterMax</em></span><span class="paramdefsep"> = </span><span class="paramdefval">-1</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Обработать все файлы в директории, соответствующие фильтрам. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">dir</td><td>Путь к директории. </td></tr>
+    <tr><td class="paramname">pattern</td><td>Паттерн перезаписи. </td></tr>
+    <tr><td class="paramname">passes</td><td>Количество проходов. </td></tr>
+    <tr><td class="paramname">extensionFilter</td><td>Фильтр по расширению (например ".txt"). Пустая строка — все файлы. </td></tr>
+    <tr><td class="paramname">sizeFilterMin</td><td>Минимальный размер в байтах (-1 — без ограничений). </td></tr>
+    <tr><td class="paramname">sizeFilterMax</td><td>Максимальный размер в байтах (-1 — без ограничений). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::runtime_error</td><td>Если директория не существует или не является директорией. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>include/utils/<a class="el" href="_batch_processor_8h_source.html">BatchProcessor.h</a></li>
+<li>src/<a class="el" href="_batch_processor_8cpp.html">BatchProcessor.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_batch_processor.html">BatchProcessor</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
+</body>
+</html>

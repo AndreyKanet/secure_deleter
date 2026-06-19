@@ -1,0 +1,321 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>My Project: Файл include/utils/common.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">My Project
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',true);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('common_8h.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Файл common.h</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Общие константы, перечисления и структуры, используемые во всём проекте.  
+<a href="#details">Подробнее...</a></p>
+<div class="textblock"><code>#include &lt;cstddef&gt;</code><br />
+<code>#include &lt;cstdint&gt;</code><br />
+<code>#include &lt;string&gt;</code><br />
+<code>#include &lt;string_view&gt;</code><br />
+</div>
+<p><a href="common_8h_source.html">См. исходные тексты.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Классы</h2></td></tr>
+<tr class="memitem:DeletionResult" id="r_DeletionResult"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_deletion_result.html">DeletionResult</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Структура, хранящая результат операции безопасного удаления.  <a href="struct_deletion_result.html#details">Подробнее...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
+Перечисления</h2></td></tr>
+<tr class="memitem:afad19d26e145c796be7843f1d7cbe993" id="r_afad19d26e145c796be7843f1d7cbe993"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#afad19d26e145c796be7843f1d7cbe993">OverwritePattern</a> : uint8_t { <a class="el" href="#afad19d26e145c796be7843f1d7cbe993a529e9e0beb5f85d1f132917c1a09860c">ZERO</a>
+, <a class="el" href="#afad19d26e145c796be7843f1d7cbe993abc21e6484530fc9d0313cb816b733396">ONE</a>
+, <a class="el" href="#afad19d26e145c796be7843f1d7cbe993a170e02e86972c2be8559884cc3c12254">RANDOM</a>
+ }</td></tr>
+<tr class="memdesc:afad19d26e145c796be7843f1d7cbe993"><td class="mdescLeft">&#160;</td><td class="mdescRight">Тип паттерна (шаблона) для перезаписи данных.  <a href="#afad19d26e145c796be7843f1d7cbe993">Подробнее...</a><br /></td></tr>
+<tr class="memitem:a4355f70984470f39484c1400e561998c" id="r_a4355f70984470f39484c1400e561998c"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a4355f70984470f39484c1400e561998c">FileValidationResult</a> { <a class="el" href="#a4355f70984470f39484c1400e561998cae0aa021e21dddbd6d8cecec71e9cf564">OK</a>
+, <a class="el" href="#a4355f70984470f39484c1400e561998cab85df04e922fe1dd3c1f0692faeaacef">SKIP</a>
+, <a class="el" href="#a4355f70984470f39484c1400e561998cacd22bad976363fdd1bfbf6759fede482">ERR</a>
+ }</td></tr>
+<tr class="memdesc:a4355f70984470f39484c1400e561998c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Результат проверки файла на возможность безопасного удаления.  <a href="#a4355f70984470f39484c1400e561998c">Подробнее...</a><br /></td></tr>
+<tr class="memitem:ac94ff0554eb8ee494d4431cdb2e6f3af" id="r_ac94ff0554eb8ee494d4431cdb2e6f3af"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#ac94ff0554eb8ee494d4431cdb2e6f3af">OperationStatus</a> { <a class="el" href="#ac94ff0554eb8ee494d4431cdb2e6f3afad0749aaba8b833466dfcbb0428e4f89c">SUCCESS</a>
+, <a class="el" href="#ac94ff0554eb8ee494d4431cdb2e6f3afacd22bad976363fdd1bfbf6759fede482">ERR</a>
+ }</td></tr>
+<tr class="memdesc:ac94ff0554eb8ee494d4431cdb2e6f3af"><td class="mdescLeft">&#160;</td><td class="mdescRight">Статус выполнения операции удаления.  <a href="#ac94ff0554eb8ee494d4431cdb2e6f3af">Подробнее...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Функции</h2></td></tr>
+<tr class="memitem:a9c61fb044c40e50a650e068d826bb00b" id="r_a9c61fb044c40e50a650e068d826bb00b"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="#a9c61fb044c40e50a650e068d826bb00b">patternToString</a> (<a class="el" href="#afad19d26e145c796be7843f1d7cbe993">OverwritePattern</a> p) noexcept</td></tr>
+<tr class="memdesc:a9c61fb044c40e50a650e068d826bb00b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Преобразует значение перечисления <a class="el" href="#afad19d26e145c796be7843f1d7cbe993" title="Тип паттерна (шаблона) для перезаписи данных.">OverwritePattern</a> в строковое представление.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Переменные</h2></td></tr>
+<tr class="memitem:a82d229dc043ea915d840a06390c86e1e" id="r_a82d229dc043ea915d840a06390c86e1e"><td class="memItemLeft"><a id="a82d229dc043ea915d840a06390c86e1e" name="a82d229dc043ea915d840a06390c86e1e"></a>
+constexpr size_t&#160;</td><td class="memItemRight"><b>DEFAULT_BUFFER_SIZE</b> = 64 * 1024</td></tr>
+<tr class="memdesc:a82d229dc043ea915d840a06390c86e1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Размер буфера для операций чтения/записи (64 КБ). <br /></td></tr>
+<tr class="memitem:a74ece8f72ec545bab3024382df4e402f" id="r_a74ece8f72ec545bab3024382df4e402f"><td class="memItemLeft"><a id="a74ece8f72ec545bab3024382df4e402f" name="a74ece8f72ec545bab3024382df4e402f"></a>
+constexpr int&#160;</td><td class="memItemRight"><b>DEFAULT_PASSES</b> = 1</td></tr>
+<tr class="memdesc:a74ece8f72ec545bab3024382df4e402f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Количество проходов перезаписи по умолчанию. <br /></td></tr>
+<tr class="memitem:a1770bf6fb0e02dfde3b38d07ab4ed460" id="r_a1770bf6fb0e02dfde3b38d07ab4ed460"><td class="memItemLeft"><a id="a1770bf6fb0e02dfde3b38d07ab4ed460" name="a1770bf6fb0e02dfde3b38d07ab4ed460"></a>
+constexpr int&#160;</td><td class="memItemRight"><b>MAX_PASSES</b> = 10</td></tr>
+<tr class="memdesc:a1770bf6fb0e02dfde3b38d07ab4ed460"><td class="mdescLeft">&#160;</td><td class="mdescRight">Максимально допустимое количество проходов перезаписи. <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Общие константы, перечисления и структуры, используемые во всём проекте. </p>
+<dl class="section date"><dt>Дата</dt><dd>2026 </dd></dl>
+</div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Перечисления</h2>
+<a id="a4355f70984470f39484c1400e561998c" name="a4355f70984470f39484c1400e561998c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4355f70984470f39484c1400e561998c">&#9670;&#160;</a></span>FileValidationResult</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a4355f70984470f39484c1400e561998c">FileValidationResult</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Результат проверки файла на возможность безопасного удаления. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Элементы перечислений</th></tr><tr><td class="fieldname"><a id="a4355f70984470f39484c1400e561998cae0aa021e21dddbd6d8cecec71e9cf564" name="a4355f70984470f39484c1400e561998cae0aa021e21dddbd6d8cecec71e9cf564"></a>OK&#160;</td><td class="fielddoc"><p>Файл пригоден для удаления. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a4355f70984470f39484c1400e561998cab85df04e922fe1dd3c1f0692faeaacef" name="a4355f70984470f39484c1400e561998cab85df04e922fe1dd3c1f0692faeaacef"></a>SKIP&#160;</td><td class="fielddoc"><p>Файл не подходит (пропускается). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a4355f70984470f39484c1400e561998cacd22bad976363fdd1bfbf6759fede482" name="a4355f70984470f39484c1400e561998cacd22bad976363fdd1bfbf6759fede482"></a>ERR&#160;</td><td class="fielddoc"><p>Произошла ошибка при проверке. </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="ac94ff0554eb8ee494d4431cdb2e6f3af" name="ac94ff0554eb8ee494d4431cdb2e6f3af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac94ff0554eb8ee494d4431cdb2e6f3af">&#9670;&#160;</a></span>OperationStatus</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#ac94ff0554eb8ee494d4431cdb2e6f3af">OperationStatus</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Статус выполнения операции удаления. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Элементы перечислений</th></tr><tr><td class="fieldname"><a id="ac94ff0554eb8ee494d4431cdb2e6f3afad0749aaba8b833466dfcbb0428e4f89c" name="ac94ff0554eb8ee494d4431cdb2e6f3afad0749aaba8b833466dfcbb0428e4f89c"></a>SUCCESS&#160;</td><td class="fielddoc"><p>Операция выполнена успешно. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ac94ff0554eb8ee494d4431cdb2e6f3afacd22bad976363fdd1bfbf6759fede482" name="ac94ff0554eb8ee494d4431cdb2e6f3afacd22bad976363fdd1bfbf6759fede482"></a>ERR&#160;</td><td class="fielddoc"><p>Произошла ошибка. </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="afad19d26e145c796be7843f1d7cbe993" name="afad19d26e145c796be7843f1d7cbe993"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afad19d26e145c796be7843f1d7cbe993">&#9670;&#160;</a></span>OverwritePattern</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#afad19d26e145c796be7843f1d7cbe993">OverwritePattern</a> : uint8_t</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Тип паттерна (шаблона) для перезаписи данных. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Элементы перечислений</th></tr><tr><td class="fieldname"><a id="afad19d26e145c796be7843f1d7cbe993a529e9e0beb5f85d1f132917c1a09860c" name="afad19d26e145c796be7843f1d7cbe993a529e9e0beb5f85d1f132917c1a09860c"></a>ZERO&#160;</td><td class="fielddoc"><p>Заполнение нулевыми байтами (0x00). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="afad19d26e145c796be7843f1d7cbe993abc21e6484530fc9d0313cb816b733396" name="afad19d26e145c796be7843f1d7cbe993abc21e6484530fc9d0313cb816b733396"></a>ONE&#160;</td><td class="fielddoc"><p>Заполнение единичными байтами (0xFF). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="afad19d26e145c796be7843f1d7cbe993a170e02e86972c2be8559884cc3c12254" name="afad19d26e145c796be7843f1d7cbe993a170e02e86972c2be8559884cc3c12254"></a>RANDOM&#160;</td><td class="fielddoc"><p>Заполнение случайными байтами. </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Функции</h2>
+<a id="a9c61fb044c40e50a650e068d826bb00b" name="a9c61fb044c40e50a650e068d826bb00b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c61fb044c40e50a650e068d826bb00b">&#9670;&#160;</a></span>patternToString()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string_view patternToString </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#afad19d26e145c796be7843f1d7cbe993">OverwritePattern</a></td>          <td class="paramname"><span class="paramname"><em>p</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Преобразует значение перечисления <a class="el" href="#afad19d26e145c796be7843f1d7cbe993" title="Тип паттерна (шаблона) для перезаписи данных.">OverwritePattern</a> в строковое представление. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">p</td><td>Паттерн перезаписи. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Строковое представление (ZERO, ONE, RANDOM или UNKNOWN). </dd></dl>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><b>include</b></li><li class="navelem"><b>utils</b></li><li class="navelem"><a href="common_8h.html">common.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
+</body>
+</html>

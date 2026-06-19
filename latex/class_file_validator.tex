@@ -1,0 +1,59 @@
+\doxysection{Класс File\+Validator}
+\hypertarget{class_file_validator}{}\label{class_file_validator}\index{FileValidator@{FileValidator}}
+
+
+Валидатор файлов.  
+
+
+
+
+{\ttfamily \+\#include $<$File\+Validator.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{common_8h_a4355f70984470f39484c1400e561998c}{File\+Validation\+Result}} \doxymbox{\hyperlink{class_file_validator_aec0526d44e259291e65aa290c0246076}{validate}} (const std::\+string \&path) const
+\begin{DoxyCompactList}\small\item\em Проверить файл по указанному пути. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Валидатор файлов. 
+
+Проверяет существование, тип (обычный файл), права на запись, скрытость/\+системность, а также возможность монопольного доступа (блокировка). 
+
+\label{class_file_validator_doc-func-members}
+\Hypertarget{class_file_validator_doc-func-members}
+\doxysubsection{Методы}
+\Hypertarget{class_file_validator_aec0526d44e259291e65aa290c0246076}\index{FileValidator@{FileValidator}!validate@{validate}}
+\index{validate@{validate}!FileValidator@{FileValidator}}
+\doxysubsubsection{\texorpdfstring{validate()}{validate()}}
+{\footnotesize\ttfamily \label{class_file_validator_aec0526d44e259291e65aa290c0246076} 
+\doxymbox{\hyperlink{common_8h_a4355f70984470f39484c1400e561998c}{File\+Validation\+Result}} File\+Validator::\+validate (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{path}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}}
+
+
+
+Проверить файл по указанному пути. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em path} & Путь к файлу. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Результат проверки (OK, SKIP, ERR).
+\end{DoxyReturn}
+
+\begin{DoxyRetVals}{Возвращаемые значения}
+{\em OK} & Файл пригоден для удаления. \\
+\hline
+{\em SKIP} & Файл не подходит (например, скрытый, заблокирован, не регулярный). \\
+\hline
+{\em ERR} & Произошла ошибка (например, файл не существует). \\
+\hline
+\end{DoxyRetVals}
+
+
+Объявления и описания членов классов находятся в файлах:\+\begin{DoxyCompactItemize}
+\item 
+include/\+core/\+\doxymbox{\hyperlink{_file_validator_8h}{File\+Validator.\+h}}\item 
+src/\+\doxymbox{\hyperlink{_file_validator_8cpp}{File\+Validator.\+cpp}}\end{DoxyCompactItemize}

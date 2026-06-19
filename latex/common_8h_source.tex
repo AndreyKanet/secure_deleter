@@ -1,0 +1,58 @@
+\doxysection{common.\+h}
+\hypertarget{common_8h_source}{}\label{common_8h_source}\index{include/utils/common.h@{include/utils/common.h}}
+\doxymbox{\hyperlink{common_8h}{См. документацию.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#ifndef\ SECURE\_DELETER\_COMMON\_H}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#define\ SECURE\_DELETER\_COMMON\_H}}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <cstddef>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <cstdint>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#include\ <string\_view>}}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00018\ \textcolor{keyword}{constexpr}\ \textcolor{keywordtype}{size\_t}\ \doxymbox{\hyperlink{common_8h_a82d229dc043ea915d840a06390c86e1e}{DEFAULT\_BUFFER\_SIZE}}\ =\ 64\ *\ 1024;}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00023\ \textcolor{keyword}{constexpr}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{common_8h_a74ece8f72ec545bab3024382df4e402f}{DEFAULT\_PASSES}}\ =\ 1;}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00028\ \textcolor{keyword}{constexpr}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{common_8h_a1770bf6fb0e02dfde3b38d07ab4ed460}{MAX\_PASSES}}\ =\ 10;}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00033\ \textcolor{keyword}{enum\ class}\ \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{OverwritePattern}}\ :\ uint8\_t\ \{}
+\DoxyCodeLine{00034\ \ \ \ \ \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993a529e9e0beb5f85d1f132917c1a09860c}{ZERO}},\ \ \ }
+\DoxyCodeLine{00035\ \ \ \ \ \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993abc21e6484530fc9d0313cb816b733396}{ONE}},\ \ \ \ }
+\DoxyCodeLine{00036\ \ \ \ \ \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993a170e02e86972c2be8559884cc3c12254}{RANDOM}}\ \ }
+\DoxyCodeLine{00037\ \};}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00042\ \textcolor{keyword}{enum\ class}\ \doxymbox{\hyperlink{common_8h_a4355f70984470f39484c1400e561998c}{FileValidationResult}}\ \{}
+\DoxyCodeLine{00043\ \ \ \ \ \doxymbox{\hyperlink{common_8h_a4355f70984470f39484c1400e561998cae0aa021e21dddbd6d8cecec71e9cf564}{OK}},\ \ \ \ }
+\DoxyCodeLine{00044\ \ \ \ \ \doxymbox{\hyperlink{common_8h_a4355f70984470f39484c1400e561998cab85df04e922fe1dd3c1f0692faeaacef}{SKIP}},\ \ }
+\DoxyCodeLine{00045\ \ \ \ \ \doxymbox{\hyperlink{common_8h_a4355f70984470f39484c1400e561998cacd22bad976363fdd1bfbf6759fede482}{ERR}}\ \ \ \ }
+\DoxyCodeLine{00046\ \};}
+\DoxyCodeLine{00047\ }
+\DoxyCodeLine{00051\ \textcolor{keyword}{enum\ class}\ \doxymbox{\hyperlink{common_8h_ac94ff0554eb8ee494d4431cdb2e6f3af}{OperationStatus}}\ \{}
+\DoxyCodeLine{00052\ \ \ \ \ \doxymbox{\hyperlink{common_8h_ac94ff0554eb8ee494d4431cdb2e6f3afad0749aaba8b833466dfcbb0428e4f89c}{SUCCESS}},\ }
+\DoxyCodeLine{00053\ \ \ \ \ \doxymbox{\hyperlink{common_8h_a4355f70984470f39484c1400e561998cacd22bad976363fdd1bfbf6759fede482}{ERR}}\ \ \ \ \ \ }
+\DoxyCodeLine{00054\ \};}
+\DoxyCodeLine{00055\ }
+\DoxyCodeLine{00059\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{struct_deletion_result}{DeletionResult}}\ \{}
+\DoxyCodeLine{00060\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{struct_deletion_result_a945bb429f1523264986966b361dfa139}{success}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00061\ \ \ \ \ std::string\ \doxymbox{\hyperlink{struct_deletion_result_abc1b46a617d63b9c516dc2bff001b03d}{path}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00062\ \ \ \ \ std::string\ \doxymbox{\hyperlink{struct_deletion_result_ae690282e909408f5b4d70dfb18d7323e}{error\_message}};\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00063\ \ \ \ \ \doxymbox{\hyperlink{common_8h_ac94ff0554eb8ee494d4431cdb2e6f3af}{OperationStatus}}\ \doxymbox{\hyperlink{struct_deletion_result_a6e2734850fa2b2de829fb807997e6f53}{status}};\ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00064\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{struct_deletion_result_ac48c5472c4a4f0501a271da874779088}{passes\_performed}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00065\ \ \ \ \ \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{OverwritePattern}}\ \doxymbox{\hyperlink{struct_deletion_result_ad065d5419de167719fd701a410c41920}{pattern\_used}};\ \ \ \ \ }
+\DoxyCodeLine{00066\ \};}
+\DoxyCodeLine{00067\ }
+\DoxyCodeLine{00073\ \textcolor{keyword}{constexpr}\ std::string\_view\ \doxymbox{\hyperlink{common_8h_a9c61fb044c40e50a650e068d826bb00b}{patternToString}}(\doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{OverwritePattern}}\ p)\ \textcolor{keyword}{noexcept}\ \{}
+\DoxyCodeLine{00074\ \ \ \ \ \textcolor{keywordflow}{switch}\ (p)\ \{}
+\DoxyCodeLine{00075\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993a529e9e0beb5f85d1f132917c1a09860c}{OverwritePattern::ZERO}}:\ \ \ \textcolor{keywordflow}{return}\ \textcolor{stringliteral}{"{}ZERO"{}};}
+\DoxyCodeLine{00076\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993abc21e6484530fc9d0313cb816b733396}{OverwritePattern::ONE}}:\ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{stringliteral}{"{}ONE"{}};}
+\DoxyCodeLine{00077\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993a170e02e86972c2be8559884cc3c12254}{OverwritePattern::RANDOM}}:\ \textcolor{keywordflow}{return}\ \textcolor{stringliteral}{"{}RANDOM"{}};}
+\DoxyCodeLine{00078\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{stringliteral}{"{}UNKNOWN"{}};}
+\DoxyCodeLine{00079\ \ \ \ \ \}}
+\DoxyCodeLine{00080\ \}}
+\DoxyCodeLine{00081\ }
+\DoxyCodeLine{00082\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

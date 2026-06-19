@@ -1,0 +1,110 @@
+\doxysection{Класс Secure\+Deleter}
+\hypertarget{class_secure_deleter}{}\label{class_secure_deleter}\index{SecureDeleter@{SecureDeleter}}
+
+
+Безопасный удалитель файлов.  
+
+
+
+
+{\ttfamily \+\#include $<$Secure\+Deleter.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{struct_deletion_result}{Deletion\+Result}} \doxymbox{\hyperlink{class_secure_deleter_a0598f6eb806dfeb15631bd7a957fe8c2}{delete\+Securely}} (const std::\+string \&path, \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{Overwrite\+Pattern}} pattern, int passes)
+\begin{DoxyCompactList}\small\item\em Полностью безопасно удалить файл. \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{class_secure_deleter_afa7ecad6a52a3d7fd4c4fce14a0d39f4}{overwrite}} (const std::\+string \&path, \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{Overwrite\+Pattern}} pattern, int passes)
+\begin{DoxyCompactList}\small\item\em Перезаписать файл без последующего удаления. \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{class_secure_deleter_a4a22388178e5a3a53b25dafe746abf72}{verify}} (const std::\+string \&path, \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{Overwrite\+Pattern}} pattern) const
+\begin{DoxyCompactList}\small\item\em Проверить, что файл полностью перезаписан заданным паттерном. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Безопасный удалитель файлов. 
+
+Выполняет перезапись содержимого файла заданным паттерном указанное число раз, затем верифицирует перезапись и, если успешно, удаляет файл. 
+
+\label{class_secure_deleter_doc-func-members}
+\Hypertarget{class_secure_deleter_doc-func-members}
+\doxysubsection{Методы}
+\Hypertarget{class_secure_deleter_a0598f6eb806dfeb15631bd7a957fe8c2}\index{SecureDeleter@{SecureDeleter}!deleteSecurely@{deleteSecurely}}
+\index{deleteSecurely@{deleteSecurely}!SecureDeleter@{SecureDeleter}}
+\doxysubsubsection{\texorpdfstring{deleteSecurely()}{deleteSecurely()}}
+{\footnotesize\ttfamily \label{class_secure_deleter_a0598f6eb806dfeb15631bd7a957fe8c2} 
+\doxymbox{\hyperlink{struct_deletion_result}{Deletion\+Result}} Secure\+Deleter::\+delete\+Securely (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{path}{, }\item[{\doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{Overwrite\+Pattern}}}]{pattern}{, }\item[{int}]{passes}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [nodiscard]}}
+
+
+
+Полностью безопасно удалить файл. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em path} & Путь к файлу. \\
+\hline
+{\em pattern} & Паттерн перезаписи. \\
+\hline
+{\em passes} & Количество проходов (будет скорректировано до \+[1..MAX\+\_\+\+PASSES]\+). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Структура \doxylink{struct_deletion_result}{Deletion\+Result} с результатом операции. 
+\end{DoxyReturn}
+\Hypertarget{class_secure_deleter_afa7ecad6a52a3d7fd4c4fce14a0d39f4}\index{SecureDeleter@{SecureDeleter}!overwrite@{overwrite}}
+\index{overwrite@{overwrite}!SecureDeleter@{SecureDeleter}}
+\doxysubsubsection{\texorpdfstring{overwrite()}{overwrite()}}
+{\footnotesize\ttfamily \label{class_secure_deleter_afa7ecad6a52a3d7fd4c4fce14a0d39f4} 
+bool Secure\+Deleter::\+overwrite (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{path}{, }\item[{\doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{Overwrite\+Pattern}}}]{pattern}{, }\item[{int}]{passes}{}\end{DoxyParamCaption})}
+
+
+
+Перезаписать файл без последующего удаления. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em path} & Путь к файлу. \\
+\hline
+{\em pattern} & Паттерн перезаписи. \\
+\hline
+{\em passes} & Количество проходов. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true, если перезапись выполнена успешно, иначе false. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em std::\+runtime\+\_\+error} & При ошибках открытия, записи или синхронизации. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_secure_deleter_a4a22388178e5a3a53b25dafe746abf72}\index{SecureDeleter@{SecureDeleter}!verify@{verify}}
+\index{verify@{verify}!SecureDeleter@{SecureDeleter}}
+\doxysubsubsection{\texorpdfstring{verify()}{verify()}}
+{\footnotesize\ttfamily \label{class_secure_deleter_a4a22388178e5a3a53b25dafe746abf72} 
+bool Secure\+Deleter::\+verify (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{path}{, }\item[{\doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{Overwrite\+Pattern}}}]{pattern}{}\end{DoxyParamCaption}) const}
+
+
+
+Проверить, что файл полностью перезаписан заданным паттерном. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em path} & Путь к файлу. \\
+\hline
+{\em pattern} & Ожидаемый паттерн. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true, если верификация прошла успешно, иначе false. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em std::\+runtime\+\_\+error} & При ошибках чтения. \\
+\hline
+\end{DoxyExceptions}
+
+
+Объявления и описания членов классов находятся в файлах:\+\begin{DoxyCompactItemize}
+\item 
+include/\+core/\+\doxymbox{\hyperlink{_secure_deleter_8h}{Secure\+Deleter.\+h}}\item 
+src/\+\doxymbox{\hyperlink{_secure_deleter_8cpp}{Secure\+Deleter.\+cpp}}\end{DoxyCompactItemize}

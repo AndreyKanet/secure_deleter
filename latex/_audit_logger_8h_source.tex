@@ -1,0 +1,32 @@
+\doxysection{Audit\+Logger.\+h}
+\hypertarget{_audit_logger_8h_source}{}\label{_audit_logger_8h_source}\index{include/utils/AuditLogger.h@{include/utils/AuditLogger.h}}
+\doxymbox{\hyperlink{_audit_logger_8h}{См. документацию.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#ifndef\ AUDITLOGGER\_H}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#define\ AUDITLOGGER\_H}}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{common_8h}{utils/common.h}}"{}}}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00019\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_audit_logger_a96fd07473207a707d48842aec9394af7}{AuditLogger}}\ \{}
+\DoxyCodeLine{00020\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00024\ \ \ \ \ \doxymbox{\hyperlink{class_audit_logger_a96fd07473207a707d48842aec9394af7}{AuditLogger}}();}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_audit_logger_a9bf3c040ccd07106cfbee6fdecc9374e}{log}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{struct_deletion_result}{DeletionResult}}\&\ result)\ \textcolor{keyword}{noexcept};}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_audit_logger_a9bf3c040ccd07106cfbee6fdecc9374e}{log}}(\textcolor{keyword}{const}\ std::string\&\ message)\ \textcolor{keyword}{noexcept};}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00045\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_audit_logger_a7816afebc85b59d5561b5dc396f0bb3c}{showLog}}()\ \textcolor{keyword}{const}\ \textcolor{keyword}{noexcept};}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00047\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00048\ \ \ \ \ std::string\ logFilePath;\ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00049\ \ \ \ \ \textcolor{keywordtype}{bool}\ fileLoggingEnabled;\ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00055\ \ \ \ \ std::string\ getCurrentTime()\ \textcolor{keyword}{const}\ \textcolor{keyword}{noexcept};}
+\DoxyCodeLine{00056\ \};}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00058\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

@@ -1,0 +1,31 @@
+\doxysection{Файл include/\+utils/\+\+File\+Utils.h}
+\hypertarget{_file_utils_8h}{}\label{_file_utils_8h}\index{include/utils/FileUtils.h@{include/utils/FileUtils.h}}
+
+
+Набор утилитных функций для работы с файлами (запись, синхронизация).  
+
+
+{\ttfamily \+\#include $<$fstream$>$}\newline
+{\ttfamily \+\#include $<$cstddef$>$}\newline
+{\ttfamily \+\#include $<$random$>$}\newline
+{\ttfamily \+\#include "{}utils/\+common.\+h"{}}\newline
+\doxysubsubsection*{Пространства имен}
+\begin{DoxyCompactItemize}
+\item 
+namespace \doxymbox{\hyperlink{namespace_file_utils}{File\+Utils}}
+\begin{DoxyCompactList}\small\item\em Пространство имён для вспомогательных файловых операций. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Функции}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{namespace_file_utils_aacc8228ba72a69de85887af7b8dec77d}{File\+Utils::\+flush\+To\+Disk}} (std::\+fstream \&file)
+\begin{DoxyCompactList}\small\item\em Сбросить буфер потока на диск и выполнить синхронизацию (fsync на Linux). \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{namespace_file_utils_af76e5b4afead3537156cdb80c13cc9a4}{File\+Utils::\+fill\+Buffer}} (char \texorpdfstring{$\ast$}{*}buffer, size\+\_\+t size, \doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{Overwrite\+Pattern}} pattern, std::\+mt19937 \&rng)
+\begin{DoxyCompactList}\small\item\em Заполнить буфер данными в соответствии с заданным паттерном. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Набор утилитных функций для работы с файлами (запись, синхронизация). 
+
+\begin{DoxyDate}{Дата}
+2026 
+\end{DoxyDate}

@@ -1,0 +1,75 @@
+\doxysection{Структура Deletion\+Result}
+\hypertarget{struct_deletion_result}{}\label{struct_deletion_result}\index{DeletionResult@{DeletionResult}}
+
+
+Структура, хранящая результат операции безопасного удаления.  
+
+
+
+
+{\ttfamily \+\#include $<$common.\+h$>$}
+
+\doxysubsubsection*{Открытые атрибуты}
+\begin{DoxyCompactItemize}
+\item 
+bool \doxymbox{\hyperlink{struct_deletion_result_a945bb429f1523264986966b361dfa139}{success}}
+\item 
+std::\+string \doxymbox{\hyperlink{struct_deletion_result_abc1b46a617d63b9c516dc2bff001b03d}{path}}
+\item 
+std::\+string \doxymbox{\hyperlink{struct_deletion_result_ae690282e909408f5b4d70dfb18d7323e}{error\+\_\+message}}
+\item 
+\doxymbox{\hyperlink{common_8h_ac94ff0554eb8ee494d4431cdb2e6f3af}{Operation\+Status}} \doxymbox{\hyperlink{struct_deletion_result_a6e2734850fa2b2de829fb807997e6f53}{status}}
+\item 
+int \doxymbox{\hyperlink{struct_deletion_result_ac48c5472c4a4f0501a271da874779088}{passes\+\_\+performed}}
+\item 
+\doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{Overwrite\+Pattern}} \doxymbox{\hyperlink{struct_deletion_result_ad065d5419de167719fd701a410c41920}{pattern\+\_\+used}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Структура, хранящая результат операции безопасного удаления. 
+
+\label{struct_deletion_result_doc-variable-members}
+\Hypertarget{struct_deletion_result_doc-variable-members}
+\doxysubsection{Данные класса}
+\Hypertarget{struct_deletion_result_ae690282e909408f5b4d70dfb18d7323e}\index{DeletionResult@{DeletionResult}!error\_message@{error\_message}}
+\index{error\_message@{error\_message}!DeletionResult@{DeletionResult}}
+\doxysubsubsection{\texorpdfstring{error\_message}{error\_message}}
+{\footnotesize\ttfamily \label{struct_deletion_result_ae690282e909408f5b4d70dfb18d7323e} 
+std::\+string Deletion\+Result::\+error\+\_\+message}
+
+Сообщение об ошибке (если есть). \Hypertarget{struct_deletion_result_ac48c5472c4a4f0501a271da874779088}\index{DeletionResult@{DeletionResult}!passes\_performed@{passes\_performed}}
+\index{passes\_performed@{passes\_performed}!DeletionResult@{DeletionResult}}
+\doxysubsubsection{\texorpdfstring{passes\_performed}{passes\_performed}}
+{\footnotesize\ttfamily \label{struct_deletion_result_ac48c5472c4a4f0501a271da874779088} 
+int Deletion\+Result::\+passes\+\_\+performed}
+
+Фактическое количество выполненных проходов. \Hypertarget{struct_deletion_result_abc1b46a617d63b9c516dc2bff001b03d}\index{DeletionResult@{DeletionResult}!path@{path}}
+\index{path@{path}!DeletionResult@{DeletionResult}}
+\doxysubsubsection{\texorpdfstring{path}{path}}
+{\footnotesize\ttfamily \label{struct_deletion_result_abc1b46a617d63b9c516dc2bff001b03d} 
+std::\+string Deletion\+Result::\+path}
+
+Путь к файлу. \Hypertarget{struct_deletion_result_ad065d5419de167719fd701a410c41920}\index{DeletionResult@{DeletionResult}!pattern\_used@{pattern\_used}}
+\index{pattern\_used@{pattern\_used}!DeletionResult@{DeletionResult}}
+\doxysubsubsection{\texorpdfstring{pattern\_used}{pattern\_used}}
+{\footnotesize\ttfamily \label{struct_deletion_result_ad065d5419de167719fd701a410c41920} 
+\doxymbox{\hyperlink{common_8h_afad19d26e145c796be7843f1d7cbe993}{Overwrite\+Pattern}} Deletion\+Result::\+pattern\+\_\+used}
+
+Использованный паттерн перезаписи. \Hypertarget{struct_deletion_result_a6e2734850fa2b2de829fb807997e6f53}\index{DeletionResult@{DeletionResult}!status@{status}}
+\index{status@{status}!DeletionResult@{DeletionResult}}
+\doxysubsubsection{\texorpdfstring{status}{status}}
+{\footnotesize\ttfamily \label{struct_deletion_result_a6e2734850fa2b2de829fb807997e6f53} 
+\doxymbox{\hyperlink{common_8h_ac94ff0554eb8ee494d4431cdb2e6f3af}{Operation\+Status}} Deletion\+Result::\+status}
+
+Статус выполнения. \Hypertarget{struct_deletion_result_a945bb429f1523264986966b361dfa139}\index{DeletionResult@{DeletionResult}!success@{success}}
+\index{success@{success}!DeletionResult@{DeletionResult}}
+\doxysubsubsection{\texorpdfstring{success}{success}}
+{\footnotesize\ttfamily \label{struct_deletion_result_a945bb429f1523264986966b361dfa139} 
+bool Deletion\+Result::\+success}
+
+Флаг успешности операции. 
+
+Объявления и описания членов структуры находятся в файле:\+\begin{DoxyCompactItemize}
+\item 
+include/\+utils/\+\doxymbox{\hyperlink{common_8h}{common.\+h}}\end{DoxyCompactItemize}

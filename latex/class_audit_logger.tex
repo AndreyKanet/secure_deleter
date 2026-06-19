@@ -1,0 +1,70 @@
+\doxysection{Класс Audit\+Logger}
+\hypertarget{class_audit_logger}{}\label{class_audit_logger}\index{AuditLogger@{AuditLogger}}
+
+
+Аудиторский логгер.  
+
+
+
+
+{\ttfamily \+\#include $<$Audit\+Logger.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_audit_logger_a96fd07473207a707d48842aec9394af7}\label{class_audit_logger_a96fd07473207a707d48842aec9394af7} 
+{\bfseries Audit\+Logger} ()
+\begin{DoxyCompactList}\small\item\em Конструктор. Инициализирует логгер, создаёт директорию и файл, если необходимо. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_audit_logger_a9bf3c040ccd07106cfbee6fdecc9374e}{log}} (const \doxymbox{\hyperlink{struct_deletion_result}{Deletion\+Result}} \&result) noexcept
+\begin{DoxyCompactList}\small\item\em Записать результат удаления в лог. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_audit_logger_a5dc42932704813bfc45f0a9893787052}{log}} (const std::\+string \&message) noexcept
+\begin{DoxyCompactList}\small\item\em Записать информационное сообщение в лог. \end{DoxyCompactList}\item 
+\Hypertarget{class_audit_logger_a7816afebc85b59d5561b5dc396f0bb3c}\label{class_audit_logger_a7816afebc85b59d5561b5dc396f0bb3c} 
+void {\bfseries show\+Log} () const noexcept
+\begin{DoxyCompactList}\small\item\em Вывести содержимое лог-\/файла в стандартный вывод. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Аудиторский логгер. 
+
+Записывает результаты удаления и информационные сообщения в CSV-\/файл, а при недоступности файла — дублирует вывод в stderr. 
+
+\label{class_audit_logger_doc-func-members}
+\Hypertarget{class_audit_logger_doc-func-members}
+\doxysubsection{Методы}
+\Hypertarget{class_audit_logger_a9bf3c040ccd07106cfbee6fdecc9374e}\index{AuditLogger@{AuditLogger}!log@{log}}
+\index{log@{log}!AuditLogger@{AuditLogger}}
+\doxysubsubsection{\texorpdfstring{log()}{log()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_audit_logger_a9bf3c040ccd07106cfbee6fdecc9374e} 
+void Audit\+Logger::\+log (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{struct_deletion_result}{Deletion\+Result}} \&}]{result}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [noexcept]}}
+
+
+
+Записать результат удаления в лог. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em result} & Структура \doxylink{struct_deletion_result}{Deletion\+Result}.\\
+\hline
+\end{DoxyParams}
+Формат CSV:\+ время, путь, паттерн, количество проходов, статус (SUCCESS/\+\+ERROR). \Hypertarget{class_audit_logger_a5dc42932704813bfc45f0a9893787052}\index{AuditLogger@{AuditLogger}!log@{log}}
+\index{log@{log}!AuditLogger@{AuditLogger}}
+\doxysubsubsection{\texorpdfstring{log()}{log()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_audit_logger_a5dc42932704813bfc45f0a9893787052} 
+void Audit\+Logger::\+log (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{message}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [noexcept]}}
+
+
+
+Записать информационное сообщение в лог. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em message} & Текст сообщения.\\
+\hline
+\end{DoxyParams}
+В CSV записывается как:\+ время, INFO, , "{}сообщение"{}. 
+
+Объявления и описания членов классов находятся в файлах:\+\begin{DoxyCompactItemize}
+\item 
+include/\+utils/\+\doxymbox{\hyperlink{_audit_logger_8h}{Audit\+Logger.\+h}}\item 
+src/\+\doxymbox{\hyperlink{_audit_logger_8cpp}{Audit\+Logger.\+cpp}}\end{DoxyCompactItemize}

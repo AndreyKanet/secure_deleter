@@ -1,0 +1,250 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>My Project: Структура DeletionResult</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">My Project
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',true);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_deletion_result.html','','struct_deletion_result-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Структура DeletionResult</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Структура, хранящая результат операции безопасного удаления.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="common_8h_source.html">common.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Открытые атрибуты</h2></td></tr>
+<tr class="memitem:a945bb429f1523264986966b361dfa139" id="r_a945bb429f1523264986966b361dfa139"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a945bb429f1523264986966b361dfa139">success</a></td></tr>
+<tr class="memitem:abc1b46a617d63b9c516dc2bff001b03d" id="r_abc1b46a617d63b9c516dc2bff001b03d"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#abc1b46a617d63b9c516dc2bff001b03d">path</a></td></tr>
+<tr class="memitem:ae690282e909408f5b4d70dfb18d7323e" id="r_ae690282e909408f5b4d70dfb18d7323e"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#ae690282e909408f5b4d70dfb18d7323e">error_message</a></td></tr>
+<tr class="memitem:a6e2734850fa2b2de829fb807997e6f53" id="r_a6e2734850fa2b2de829fb807997e6f53"><td class="memItemLeft"><a class="el" href="common_8h.html#ac94ff0554eb8ee494d4431cdb2e6f3af">OperationStatus</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6e2734850fa2b2de829fb807997e6f53">status</a></td></tr>
+<tr class="memitem:ac48c5472c4a4f0501a271da874779088" id="r_ac48c5472c4a4f0501a271da874779088"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ac48c5472c4a4f0501a271da874779088">passes_performed</a></td></tr>
+<tr class="memitem:ad065d5419de167719fd701a410c41920" id="r_ad065d5419de167719fd701a410c41920"><td class="memItemLeft"><a class="el" href="common_8h.html#afad19d26e145c796be7843f1d7cbe993">OverwritePattern</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad065d5419de167719fd701a410c41920">pattern_used</a></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Структура, хранящая результат операции безопасного удаления. </p>
+</div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="ae690282e909408f5b4d70dfb18d7323e" name="ae690282e909408f5b4d70dfb18d7323e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae690282e909408f5b4d70dfb18d7323e">&#9670;&#160;</a></span>error_message</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string DeletionResult::error_message</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Сообщение об ошибке (если есть). </p>
+
+</div>
+</div>
+<a id="ac48c5472c4a4f0501a271da874779088" name="ac48c5472c4a4f0501a271da874779088"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac48c5472c4a4f0501a271da874779088">&#9670;&#160;</a></span>passes_performed</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int DeletionResult::passes_performed</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Фактическое количество выполненных проходов. </p>
+
+</div>
+</div>
+<a id="abc1b46a617d63b9c516dc2bff001b03d" name="abc1b46a617d63b9c516dc2bff001b03d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc1b46a617d63b9c516dc2bff001b03d">&#9670;&#160;</a></span>path</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string DeletionResult::path</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Путь к файлу. </p>
+
+</div>
+</div>
+<a id="ad065d5419de167719fd701a410c41920" name="ad065d5419de167719fd701a410c41920"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad065d5419de167719fd701a410c41920">&#9670;&#160;</a></span>pattern_used</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="common_8h.html#afad19d26e145c796be7843f1d7cbe993">OverwritePattern</a> DeletionResult::pattern_used</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Использованный паттерн перезаписи. </p>
+
+</div>
+</div>
+<a id="a6e2734850fa2b2de829fb807997e6f53" name="a6e2734850fa2b2de829fb807997e6f53"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6e2734850fa2b2de829fb807997e6f53">&#9670;&#160;</a></span>status</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="common_8h.html#ac94ff0554eb8ee494d4431cdb2e6f3af">OperationStatus</a> DeletionResult::status</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Статус выполнения. </p>
+
+</div>
+</div>
+<a id="a945bb429f1523264986966b361dfa139" name="a945bb429f1523264986966b361dfa139"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a945bb429f1523264986966b361dfa139">&#9670;&#160;</a></span>success</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool DeletionResult::success</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Флаг успешности операции. </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов структуры находятся в файле:<ul>
+<li>include/utils/<a class="el" href="common_8h_source.html">common.h</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="struct_deletion_result.html">DeletionResult</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
+</body>
+</html>
