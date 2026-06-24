@@ -1,13 +1,14 @@
 var indexSectionsWithContent =
 {
-  0: "abcdefglmoprsvz",
+  0: "abcdefglmoprsvzбикнопрстуф–",
   1: "abcdfs",
   2: "f",
   3: "abcfms",
   4: "abcdfglopsv",
   5: "demps",
   6: "fo",
-  7: "eorsz"
+  7: "eorsz",
+  8: "dsбикнопрстуф–"
 };
 
 var indexSectionNames =
@@ -19,7 +20,8 @@ var indexSectionNames =
   4: "functions",
   5: "variables",
   6: "enums",
-  7: "enumvalues"
+  7: "enumvalues",
+  8: "pages"
 };
 
 var indexSectionLabels =
@@ -31,6 +33,7 @@ var indexSectionLabels =
   4: "Функции",
   5: "Переменные",
   6: "Перечисления",
-  7: "Элементы перечислений"
+  7: "Элементы перечислений",
+  8: "Страницы"
 };
 

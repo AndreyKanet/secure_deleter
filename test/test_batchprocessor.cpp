@@ -52,3 +52,13 @@ TEST_F(BatchProcessorTest, CollectFilesWithExtension) {
         EXPECT_EQ(f.extension().string(), ".txt");
     }
 }
+
+TEST_F(BatchProcessorTest, ProcessDirectoryThrowsIfDirNotExists) {
+    SecureDeleter deleter;
+    AuditLogger logger;
+    BatchProcessor processor(deleter, logger);
+    EXPECT_THROW(
+        processor.processDirectory("/this/dir/does/not/exist", OverwritePattern::ZERO, 1),
+        std::runtime_error
+    );
+}

@@ -81,3 +81,21 @@ TEST_F(SecureDeleterTest, DeleteSecurelyLogsErrorIfFileNotExists) {
     EXPECT_FALSE(result.success);
     EXPECT_EQ(result.status, OperationStatus::ERR);
 }
+
+TEST_F(SecureDeleterTest, OverwriteThrowsIfFileNotExists) {
+    SecureDeleter deleter;
+    fs::remove(test_file_);
+    EXPECT_THROW(
+        deleter.overwrite(test_file_.string(), OverwritePattern::ZERO, 1),
+        std::runtime_error
+    );
+}
+
+TEST_F(SecureDeleterTest, VerifyThrowsIfFileNotExists) {
+    SecureDeleter deleter;
+    fs::remove(test_file_);
+    EXPECT_THROW(
+        deleter.verify(test_file_.string(), OverwritePattern::ZERO),
+        std::runtime_error
+    );
+}

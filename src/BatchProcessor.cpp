@@ -32,7 +32,6 @@ std::vector<fs::path> BatchProcessor::collectFiles(const std::string& dir,
         std::error_code ec;
         auto size = fs::file_size(entry.path(), ec);
         if (ec) continue;
-        // Приводим беззнаковый размер к знаковому для сравнения
         long long fileSize = static_cast<long long>(size);
         if (sizeFilterMin >= 0 && fileSize < sizeFilterMin) continue;
         if (sizeFilterMax >= 0 && fileSize > sizeFilterMax) continue;

@@ -25,6 +25,18 @@
 var NAVTREE =
 [
   [ "My Project", "index.html", [
+    [ "Secure Deleter – консольная утилита безопасного удаления файлов", "md__r_e_a_d_m_e.html", [
+      [ "или", "md__r_e_a_d_m_e.html#autotoc_md4", [
+        [ "Сборка проекта", "md__r_e_a_d_m_e.html#autotoc_md1", null ],
+        [ "Требования", "md__r_e_a_d_m_e.html#autotoc_md2", null ],
+        [ "Инструкция", "md__r_e_a_d_m_e.html#autotoc_md3", [
+          [ "Настройка сборки под разные компиляторы", "md__r_e_a_d_m_e.html#autotoc_md5", null ],
+          [ "Использование", "md__r_e_a_d_m_e.html#autotoc_md6", null ],
+          [ "Ограничения и особенности", "md__r_e_a_d_m_e.html#autotoc_md7", null ],
+          [ "Пояснения к сложным участкам кода", "md__r_e_a_d_m_e.html#autotoc_md8", null ]
+        ] ]
+      ] ]
+    ] ],
     [ "Пространства имен", "namespaces.html", [
       [ "Пространства имен", "namespaces.html", "namespaces_dup" ],
       [ "Члены пространств имен", "namespacemembers.html", [
